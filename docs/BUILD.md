@@ -22,7 +22,7 @@ solids live beside the lower print files. Other upper finishes are alternative
 prints of the same upper shell. Do not print every finish. `Glyph_Edition` is
 a separate top-level folder in `DrumBoy_Ultimate`, not inside `01_Centered`.
 
-Use `01_Centered` for the preferred middle split. Print both lower halves and both upper halves from ONE finish folder. The staggered lower seam keeps the center bolt hole intact. The cartridge, magnetic connection, straight rear lip and fitted internal dimensions are retained from the tested release.
+Use `01_Centered` for the preferred middle split. Print both lower halves and both upper halves from ONE finish folder. The staggered lower seam keeps the center bolt hole intact. The magnetic connection, straight rear lip and fitted internal dimensions reflect the current RC2 CAD; physical validation of the latest changes is still underway.
 
 ## Choose the layout
 
@@ -59,13 +59,13 @@ The **lower** STL/`_X1C.3mf` versions have a shallow 0.4 mm recessed rear I/O le
 
 One large shell part per X1 Carbon plate. Profiles use a 0.4 mm nozzle, 0.20 mm layers and three walls. Review Preview after changing filament assignments. Raised shells use normal snug support; face-down shell projects use build-plate-only supports for local geometry. Three plain lower-left profiles use normal snug supports with support on the model allowed to reach the local overhang; retain the supplied profile. Do not assume every internal feature is support-free.
 
-Retain the main device's acrylic, PCB stack, standoffs and rubber risers. Dry-fit the hardware at every mounting point and check screw engagement before final tightening; the CAD solids do not include a complete fastener bill of materials. Fit the slider and check full travel before tightening. New chamfered shoulders protect its outer thumb pad while leaving finger access. A small `Fit_First/Switch_Guard` set allows this change to be tested separately. `Fit_First/CODE_Backplane_Coupon.3mf` tests the corrected CODE opening and its neighboring jack. The older magnetic dock gauge only tests the docking region.
+Retain the main device's acrylic, PCB stack, standoffs and rubber risers. The planned main case fasteners are nine M3 × 20 mm cylindrical socket-head screws from the top, with matching hex nuts in the lower wells. Dry-fit every location and check engagement before final tightening; the CAD models the holes and wells, not the supplied hardware. Fit the slider and check full travel before tightening. New chamfered shoulders protect its outer thumb pad while leaving finger access. A small `Fit_First/Switch_Guard` set allows this change to be tested separately. `Fit_First/CODE_Backplane_Coupon.3mf` tests the corrected CODE opening and its neighboring jack. The older magnetic dock gauge only tests the docking region.
 
-The CODE connector opening is corrected to the official J3 position (X = −59.5 mm), clearing a 10.12 × 6.50 mm corridor through the rear panel. The main underside stays flat. Each of its four adhesive-foot recesses is Ø13 mm and 1.6 mm deep. Rear decoration is recessed or flush. The original magnetic dock and tight upper lip are retained. Clear the nut wells and magnet pockets before assembly.
+The CODE connector opening is aligned with J3 (X = −59.5 mm). Check the actual plug with the CODE fit coupon and again with the ChargePad docked; the usable opening varies where it meets the dock-pocket wall. The main underside stays flat. Each of its four adhesive-foot recesses is Ø13 mm and 1.6 mm deep. Rear decoration is recessed or flush. The original magnetic dock and tight upper lip are retained. Clear the nut wells and magnet pockets before assembly.
 
 ## Accessories
 
-- `ChargePad`: the fitted angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. RC2 adds the two ChargePad extrusion features. Dry-fit both printed halves, then check magnetic docking, USB-C seating, switch access, and cradle storage.
+- `ChargePad`: the angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. RC2 adds material to the upper and lower cartridge shells at their end regions; the new fit has CAD checks but still needs a physical print check. Dry-fit both printed halves, then check the side-wall openings, magnetic docking, USB-C seating, switch access, and cradle storage.
 - `Magnetic_USB_C_Cover`: the approved sculpted cover with tapered ends, flared USB-C opening and grip grooves, using the same magnetic attachment.
 - `Desk_Cradle_Contoured_12deg`: the contoured drop-in cradle with a larger storage bay and optional ChargePad tray. See [contoured cradle printing and assembly](CONTOURED-CRADLE.md).
 - `Desk_Cradle_12deg` (flush deck option): print left and right for the X1 Carbon. The doorless storage pocket fits a removable ChargePad insert. The perimeter is smooth. Four recessed foot wells, two optional inboard locators and flush plugs are included. See [cradle printing and assembly](FLUSH-CRADLE.md).
@@ -82,4 +82,6 @@ The December SD relief passed CAD and mesh checks. The locator still needs physi
 
 ## Final microSD check
 
-With the unit off, cycle a spare card through the socket several times. Confirm that the card follows the locator, clicks in, ejects freely, and can be pinched at the widened side. Confirm it cannot drop into the enclosure. Try this before gluing an insert or printing an entire replacement shell. Record the locator variant, card, material, and result. The optional clamshell key requires a separate check of grip and click travel.
+The optional key prototype is a **separate release ZIP**, `DrumBoy-Pro-SD-Clamshell-Prototype.zip`. Start with `DrumBoy_SD_Key_Head_R2/Lower_Slot_Fit_Coupon.stl` and read its `START_HERE.md` before choosing a key lid or replacement lower. For the glue-in L bezel on an already printed case, use `DrumBoy-Pro-SD-L-Bezel.zip` → `outputs/DrumBoy_SD_Bezel/Retrofit_Fit_Check/SD_Card_L_Insert_Nominal.stl` (or its extra-clearance variant). These are alternatives, not required parts for the base shell.
+
+With the unit off, cycle a spare card through the socket several times. Confirm that the card follows the locator, clicks in, ejects freely, and can be pinched at the widened side; the CAD opening alone does not establish finger clearance. Confirm it cannot drop into the enclosure. Try this before gluing an insert or printing an entire replacement shell. Record the locator variant, card, material, and result. The optional clamshell key requires a separate check of grip and click travel.
