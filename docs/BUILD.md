@@ -1,0 +1,63 @@
+# DrumBoy Pro — Ultimate magnetic case
+
+Use `01_Centered` for the preferred middle split. Print both lower halves and both upper halves from ONE finish folder. The staggered lower seam keeps the center bolt hole intact. The cartridge, magnetic connection, straight rear lip and fitted internal dimensions are retained from the tested release.
+
+## Choose the layout
+
+| Folder | Layout |
+| --- | --- |
+| `01_Centered` | Stepped middle upper joint and staggered lower joint |
+| `00_Original_Offset` | Upper split −20 mm, lower +17 mm |
+| `02_Mirrored` | Upper split +20 mm, lower −17 mm |
+| `03_Racing_Stripe` | Three upper sections and two lower halves |
+
+The racing stripe center has three separate islands around the controls. Print every center island for the raised edition. Other finishes contain the islands together in one multipart project. Keep their relative placement when assembling.
+
+Optional registration: `01_Centered/Optional_Registration/Diamond_Keys_Print_4.stl` contains FOUR keys. Two are needed; two are spares. Leave sockets empty if the fit binds. Align the dry seam before gluing.
+
+## Choose the finish
+
+| Folder | Finish and orientation |
+| --- | --- |
+| `Upper_Raised` | Raised I/O symbols, face up, normal snug supports |
+| `Upper_Paint_Face_Down` | Recessed symbols for paint filling, face down |
+| `Upper_Flush_AMS` | Two-color flush face, face down |
+| `Upper_One_Layer_Clear` | One 0.20 mm transparent face layer |
+| `Upper_Two_Layer_Clear` | Two 0.20 mm transparent face layers |
+| `Glyph_Edition/<layout>/Clear_1_Layer` | Separate decorative edition, one transparent layer |
+| `Glyph_Edition/<layout>/Clear_2_Layer` | Separate decorative edition, two transparent layers |
+
+The decorative edition uses a fixed 30° diagonal grid of the manufacturer's key glyphs. The repeat is cropped at openings and masked around I/O symbols and the front rabbit mark. It does not represent current menu functions.
+
+AMS assignments: **1 shell PLA, 2 contrasting I/O PLA, 3 transparent PLA, 4 decorative glyph PLA** (slot 4 only for the decorative edition). Assign the actual materials and build plate before slicing. The white preview color for slot 3 represents transparent filament. Keep 0.20 mm layers and the provided face-down placement. Optical clarity depends on filament and plate; renders show an ideal clear skin. TPU and PETG are not substituted for this clear PLA face in the supplied profiles.
+
+The **lower** STL/`_X1C.3mf` versions have a shallow 0.4 mm recessed rear I/O legend and DrumBoy Pro wordmark. Use `Lower_*_Legend_AMS.3mf` for a flush contrasting inlay instead. Choose either plain or inlaid lower for each half. The shallow engraving itself requires no added support; the lower's existing pockets still use the supplied supports.
+
+## Print and assemble
+
+One large shell part per X1 Carbon plate. Profiles use a 0.4 mm nozzle, 0.20 mm layers and three walls. Review Preview after changing filament assignments. Raised shells use normal snug support; face-down shell projects use build-plate-only supports for local geometry. Three plain lower-left profiles use normal snug supports with support on the model allowed to reach the local overhang; retain the supplied profile. Do not assume every internal feature is support-free.
+
+Retain the main device's acrylic, PCB stack, standoffs and rubber risers. Use nine M3 × 20 mm cylindrical socket-head screws from the top, with hex nuts in the lower wells. Fit the slider and check full travel before tightening. New chamfered shoulders protect its outer thumb pad while leaving finger access. A small `Fit_First/Switch_Guard` set allows this change to be tested separately. `Fit_First/CODE_Backplane_Coupon.3mf` tests the corrected CODE opening and its neighboring jack. The older magnetic dock gauge only tests the docking region.
+
+The CODE connector opening is corrected to the official J3 position (X = −59.5 mm), clearing a 10.12 × 6.50 mm corridor through the rear panel. The main underside stays flat. Each of its four adhesive-foot recesses is Ø13 mm and 1.6 mm deep. Rear decoration is recessed or flush. The original magnetic dock and tight upper lip are retained. Clear the nut wells and magnet pockets before assembly.
+
+## Accessories
+
+- `ChargePad`: the fitted angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. No cartridge redesign in this release.
+- `Magnetic_USB_C_Cover`: the approved sculpted cover with tapered ends, flared USB-C opening and grip grooves, using the same magnetic attachment.
+- `Desk_Cradle_Contoured_12deg`: the contoured drop-in cradle with a larger storage bay and optional ChargePad tray. See [contoured cradle printing and assembly](CONTOURED-CRADLE.md).
+- `Desk_Cradle_12deg` (flush deck option): print left and right for the X1 Carbon. The doorless storage pocket fits a removable ChargePad insert. The perimeter is smooth. Four recessed foot wells, two optional inboard locators and flush plugs are included. See [cradle printing and assembly](FLUSH-CRADLE.md).
+- `Full_Size_Unsplit`: one-piece upper, lower and cradle, including raised, paint-fill, AMS and clearcoat options. See [larger-bed printing](LARGE-BED.md).
+- `Accessories/LED_Light_Pipes`: transparent PETG, extended robust inserts, 10 mm overall with light press-fit ribs. The design clears the LEDs; do not force an insert against electronics.
+- `Accessories/Optional_Port_Braces`: one-piece support or curved pair plus USB-C brace. Follow the included installation notes.
+- `Accessories/Optional_Knob_Caps`: existing facet/flute options and fit trials.
+
+Magnet pockets are Ø6.30 × 3.05 mm for the supplied nominal Ø6 mm discs just under 3 mm thick. Two magnets in the main case, two in the ChargePad and two in the optional cover. Check polarity against the actual host before fixing them, and keep faces flush.
+
+`Assembly` STEP files are for inspection, not plate-sized print jobs. `Source` contains editable generation scripts and vector artwork. Fusion imports preserve the earlier project history; this is not yet a fully constrained native parametric rebuild. Manufacturing clearances still require a physical print check with the chosen filament.
+
+See `Verification` inside the Ultimate print package for the baseline checks. The December SD relief passed CAD and mesh checks. The locator still needs physical validation. Historical baseline checks, where included, are labeled separately.
+
+## Final microSD check
+
+With the unit off, cycle a spare card through the socket several times. Confirm that the card follows the locator, clicks in, ejects freely, and can be pinched at the widened side. Confirm it cannot drop into the enclosure. Try this before gluing an insert or printing an entire replacement shell. Record the locator variant, card, material, and result. The optional clamshell key requires a separate check of grip and click travel.
