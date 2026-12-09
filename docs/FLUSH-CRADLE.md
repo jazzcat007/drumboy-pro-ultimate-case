@@ -1,5 +1,7 @@
 # 12° storage cradle
 
+In the Print and STEP ZIP, open `DrumBoy_Ultimate/Desk_Cradle_12deg/` for the split prints and insert. The one-piece print is in `DrumBoy_Ultimate/Full_Size_Unsplit/`.
+
 Print `Cradle_Left_X1C.3mf` and `Cradle_Right_X1C.3mf` separately. Dry-fit the two halves and align the pocket floor before bonding the center seam. The split plates are set up for a 0.4 mm nozzle, four walls and supports off. The one-piece cradle is in `Full_Size_Unsplit`.
 
 Lift the DrumBoy straight out to access the 136 × 64 mm doorless compartment. The pocket has 4 mm corner radii and about 29 mm of overhead clearance at its shallowest point. Keep loose contents below the DrumBoy's seating plane. The thicker sole adds 7 mm of height and leaves a 3.4 mm floor under the pocket.

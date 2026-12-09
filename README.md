@@ -3,8 +3,8 @@
 A printable enclosure for the Randomwaves DrumBoy Pro with an optional magnetic
 ChargePad cartridge, USB-C cover, and 12° drop-in cradle with storage.
 
-**v1 release candidate.** The final microSD locator fit test is in progress.
-The test result will determine when this becomes v1.0.0.
+**v1 release candidate.** Physical microSD access on the current lower shell
+still needs a fit test. That result will determine when this becomes v1.0.0.
 
 ## Download the printable files
 
@@ -31,8 +31,9 @@ Check downloads against [SHA256SUMS.txt](SHA256SUMS.txt).
 Start with the [printing and assembly guide](docs/BUILD.md) and
 [split and finish guide](docs/EDITIONS.md). Use
 `01_Centered` with the raised finish for a first build on an X1 Carbon or
-similar bed. Start with the microSD fit piece if you plan to use the locator.
+similar bed. Test microSD access on the assembled case before committing to an
+optional locator.
 
-The photos show a November prototype. The current RC2 CAD includes subsequent CODE, microSD, and ChargePad changes; use the release files for printing. For the optional microSD key, the test part is `DrumBoy_SD_Key_Head_R2/Lower_Slot_Fit_Coupon.stl` inside the separate [SD clamshell prototype ZIP](https://github.com/jazzcat007/drumboy-pro-ultimate-case/releases/download/v1.0.0-rc.2/DrumBoy-Pro-SD-Clamshell-Prototype.zip).
+The photos show a November prototype. The current RC2 CAD includes subsequent CODE, microSD, and ChargePad changes; use the release files for printing. For the optional microSD clamshell key, the replacement-lower test part is `DrumBoy_SD_Key_Head_R2/Lower_Slot_Fit_Coupon.stl` inside the separate [SD clamshell prototype ZIP](https://github.com/jazzcat007/drumboy-pro-ultimate-case/releases/download/v1.0.0-rc.2/DrumBoy-Pro-SD-Clamshell-Prototype.zip).
 
 [CAD and remix guide](cad/README.md) · [License](LICENSE) · [Credits](docs/CREDITS.md)

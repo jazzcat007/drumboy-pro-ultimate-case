@@ -28,4 +28,4 @@ slicer. Transparent PETG is for the separate LED inserts.
 The Directional I/O package adds arrows to the relevant LINE, SYNC, and MIDI
 symbols. It supplies centered and full-size alternatives with matching
 lower legend files. The optional clamshell microSD key is in the separate
-`DrumBoy-Pro-SD-Clamshell-Prototype.zip`; test `DrumBoy_SD_Key_Head_R2/Lower_Slot_Fit_Coupon.stl` first.
+`DrumBoy-Pro-SD-Clamshell-Prototype.zip`; use `DrumBoy_SD_Key_Head_R2/Lower_Slot_Fit_Coupon.stl` before printing its replacement lower. Test base-shell card access separately.

@@ -1,5 +1,7 @@
 # Contoured 12° cradle
 
+In the Print and STEP ZIP, open `DrumBoy_Ultimate/Desk_Cradle_Contoured_12deg/` for the split prints and tray. The one-piece print is in `DrumBoy_Ultimate/Full_Size_Unsplit/`.
+
 The seat follows the bevel of the Ultimate main lower shell. The 5.5 mm rim captures the case on its front, sides and rear corners, with 0.55 mm nominal clearance per side and a flared lead-in. Lift the DrumBoy vertically out of the seat. The center rear opening accommodates the magnetic ChargePad or shaped USB-C cover, and the four Ø16 × 5 mm foot recesses accommodate installed rubber feet.
 
 On an X1 Carbon, print `Cradle_Left_X1C.3mf` and `Cradle_Right_X1C.3mf` on separate plates, sole down. Dry-fit the seam and check the device drops in and sits flat before bonding the two halves. The one-piece alternative is `Full_Size_Unsplit/Desk_Cradle_Contoured_12deg_Full.stl`, with a 299.8 × 191.8 mm footprint.

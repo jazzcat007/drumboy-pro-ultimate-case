@@ -1,6 +1,8 @@
 # Full-size unsplit prints
 
-Each main shell and the cradle are single-piece prints. The upper footprint is 298.6 × 180 mm, the lower is 296 × 180 mm, and the flush-deck cradle is 282 × 167.7 mm, and the contoured cradle is 299.8 × 191.8 mm. Allow extra room around the part for brim, purge tower and any excluded area on your bed.
+The files named below are in `DrumBoy_Ultimate/Full_Size_Unsplit/` inside the Print and STEP ZIP.
+
+Each main shell and cradle is a single-piece print. The upper footprint is 298.6 × 180 mm, the lower is 296 × 180 mm, the flush-deck cradle is 282 × 167.7 mm, and the contoured cradle is about 299.8 × 191.8 mm. Allow extra room around the part for brim, purge tower and any excluded area on your bed.
 
 - Choose `Upper_Raised_Full.stl` for face-up raised symbols or `Upper_Paint_Face_Down_Full.stl` for face-down paint fill.
 - Choose the corresponding 3MF for flush color, one or two clear layers, or the diagonal glyph clearcoat edition.
