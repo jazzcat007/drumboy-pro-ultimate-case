@@ -43,7 +43,7 @@ The CODE connector opening is corrected to the official J3 position (X = −59.5
 
 ## Accessories
 
-- `ChargePad`: the fitted angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. No cartridge redesign in this release.
+- `ChargePad`: the fitted angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. RC2 adds the two ChargePad extrusion features. Dry-fit both printed halves, then check magnetic docking, USB-C seating, switch access, and cradle storage.
 - `Magnetic_USB_C_Cover`: the approved sculpted cover with tapered ends, flared USB-C opening and grip grooves, using the same magnetic attachment.
 - `Desk_Cradle_Contoured_12deg`: the contoured drop-in cradle with a larger storage bay and optional ChargePad tray. See [contoured cradle printing and assembly](CONTOURED-CRADLE.md).
 - `Desk_Cradle_12deg` (flush deck option): print left and right for the X1 Carbon. The doorless storage pocket fits a removable ChargePad insert. The perimeter is smooth. Four recessed foot wells, two optional inboard locators and flush plugs are included. See [cradle printing and assembly](FLUSH-CRADLE.md).

@@ -12,3 +12,5 @@ STEP files to preserve an existing seam. Edit a copy and retain the cutouts,
 controls, screw axes, and docking datums until you have checked your changes
 against the hardware. Rebuild any affected multi-material inlays and review
 the resulting toolpaths before printing.
+
+The ChargePad upper and lower STEP solids include both RC2 extrusion changes.
