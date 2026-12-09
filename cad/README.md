@@ -1,6 +1,12 @@
 # Editable CAD
 
-Download the Fusion F3D archive or open the STEP solids in the print package.
+This folder contains five editable reference STEP solids. It does not contain
+the centered split print files named in the build guide. Get those from the
+**[complete RC2 Print and STEP ZIP](https://github.com/jazzcat007/drumboy-pro-ultimate-case/releases/download/v1.0.0-rc.2/DrumBoy-Pro-Ultimate-Print-and-STEP.zip)**:
+`DrumBoy_Ultimate/01_Centered/Upper_Raised/` and
+`DrumBoy_Ultimate/01_Centered/Lower/`.
+
+Download the [Fusion F3D archive](https://github.com/jazzcat007/drumboy-pro-ultimate-case/releases/tag/v1.0.0-rc.2) or open the STEP solids in the print package.
 The F3D includes the current main shell, dock, and cradle with Fusion history.
 Its fitted geometry includes imported solids. Some device dimensions and
 clearances live in those solids instead of a single parameter table.
