@@ -54,9 +54,9 @@ The CODE connector opening is corrected to the official J3 position (X = −59.5
 
 Magnet pockets are Ø6.30 × 3.05 mm for the supplied nominal Ø6 mm discs just under 3 mm thick. Two magnets in the main case, two in the ChargePad and two in the optional cover. Check polarity against the actual host before fixing them, and keep faces flush.
 
-`Assembly` STEP files are for inspection, not plate-sized print jobs. `Source` contains editable generation scripts and vector artwork. Fusion imports preserve the earlier project history; this is not yet a fully constrained native parametric rebuild. Manufacturing clearances still require a physical print check with the chosen filament.
+`Assembly` STEP files are for inspection, not plate-sized print jobs. Fusion imports preserve the earlier project history; this is not yet a fully constrained native parametric rebuild. Manufacturing clearances still require a physical print check with the chosen filament.
 
-See `Verification` inside the Ultimate print package for the baseline checks. The December SD relief passed CAD and mesh checks. The locator still needs physical validation. Historical baseline checks, where included, are labeled separately.
+The December SD relief passed CAD and mesh checks. The locator still needs physical validation. Historical baseline checks, where included, are labeled separately.
 
 ## Final microSD check
 

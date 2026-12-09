@@ -10,7 +10,7 @@ The test result will determine when this becomes v1.0.0.
 
 Start with the [printing and assembly guide](docs/BUILD.md) and
 [split and finish guide](docs/EDITIONS.md). Download the print and CAD packages
-from [GitHub Releases](../../releases). Use `01_Centered` with the raised finish
+from [GitHub Releases](https://github.com/jazzcat007/drumboy-pro-ultimate-case/releases). Use `01_Centered` with the raised finish
 for a first build on an X1 Carbon or similar bed. Start with the microSD fit
 piece if you plan to use the locator.
 
