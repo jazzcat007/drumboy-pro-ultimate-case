@@ -1,5 +1,27 @@
 # DrumBoy Pro — Ultimate magnetic case
 
+## Which files to use
+
+Download the **Print and STEP ZIP** from the latest release and open its
+`DrumBoy_Ultimate` folder. The repository's `cad/` folder contains five
+reference STEP masters, not the full printable set. The Fusion F3D is a
+separate release download. For printing, use the STL or 3MF files in the ZIP;
+STEP files are editable solids and assembly views are for inspection.
+
+For a centered raised build, the actual four shell files are:
+
+| Part | X1 Carbon project in the print ZIP |
+| --- | --- |
+| Upper left | `01_Centered/Upper_Raised/Upper_Left_X1C.3mf` |
+| Upper right | `01_Centered/Upper_Raised/Upper_Right_X1C.3mf` |
+| Lower left | `01_Centered/Lower/Lower_Left_X1C.3mf` |
+| Lower right | `01_Centered/Lower/Lower_Right_X1C.3mf` |
+
+Those upper STEP solids live in `01_Centered/STEP_Parts/`; the lower STEP
+solids live beside the lower print files. Other upper finishes are alternative
+prints of the same upper shell. Do not print every finish. `Glyph_Edition` is
+a separate top-level folder in `DrumBoy_Ultimate`, not inside `01_Centered`.
+
 Use `01_Centered` for the preferred middle split. Print both lower halves and both upper halves from ONE finish folder. The staggered lower seam keeps the center bolt hole intact. The cartridge, magnetic connection, straight rear lip and fitted internal dimensions are retained from the tested release.
 
 ## Choose the layout
@@ -37,7 +59,7 @@ The **lower** STL/`_X1C.3mf` versions have a shallow 0.4 mm recessed rear I/O le
 
 One large shell part per X1 Carbon plate. Profiles use a 0.4 mm nozzle, 0.20 mm layers and three walls. Review Preview after changing filament assignments. Raised shells use normal snug support; face-down shell projects use build-plate-only supports for local geometry. Three plain lower-left profiles use normal snug supports with support on the model allowed to reach the local overhang; retain the supplied profile. Do not assume every internal feature is support-free.
 
-Retain the main device's acrylic, PCB stack, standoffs and rubber risers. Use nine M3 × 20 mm cylindrical socket-head screws from the top, with hex nuts in the lower wells. Fit the slider and check full travel before tightening. New chamfered shoulders protect its outer thumb pad while leaving finger access. A small `Fit_First/Switch_Guard` set allows this change to be tested separately. `Fit_First/CODE_Backplane_Coupon.3mf` tests the corrected CODE opening and its neighboring jack. The older magnetic dock gauge only tests the docking region.
+Retain the main device's acrylic, PCB stack, standoffs and rubber risers. Dry-fit the hardware at every mounting point and check screw engagement before final tightening; the CAD solids do not include a complete fastener bill of materials. Fit the slider and check full travel before tightening. New chamfered shoulders protect its outer thumb pad while leaving finger access. A small `Fit_First/Switch_Guard` set allows this change to be tested separately. `Fit_First/CODE_Backplane_Coupon.3mf` tests the corrected CODE opening and its neighboring jack. The older magnetic dock gauge only tests the docking region.
 
 The CODE connector opening is corrected to the official J3 position (X = −59.5 mm), clearing a 10.12 × 6.50 mm corridor through the rear panel. The main underside stays flat. Each of its four adhesive-foot recesses is Ø13 mm and 1.6 mm deep. Rear decoration is recessed or flush. The original magnetic dock and tight upper lip are retained. Clear the nut wells and magnet pockets before assembly.
 
