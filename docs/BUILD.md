@@ -22,7 +22,7 @@ solids live beside the lower print files. Other upper finishes are alternative
 prints of the same upper shell. Do not print every finish. `Glyph_Edition` is
 a separate top-level folder in `DrumBoy_Ultimate`, not inside `01_Centered`.
 
-Use `01_Centered` for the preferred middle split. Print both lower halves and both upper halves from ONE finish folder. The staggered lower seam keeps the center bolt hole intact. The magnetic connection, straight rear lip and fitted internal dimensions reflect the current RC2 CAD; physical validation of the latest changes is still underway.
+Use `01_Centered` for the preferred middle split. Print both halves from `01_Centered/Lower/` and both upper halves from the same upper finish folder. The staggered lower seam keeps the center bolt hole intact. The project maintainer confirmed the physical fit of the RC2 build, with the microSD slot still pending.
 
 ## Choose the layout
 
@@ -65,7 +65,7 @@ The CODE connector opening is aligned with J3 (X = −59.5 mm). Check the actual
 
 ## Accessories
 
-- `ChargePad`: the angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. RC2 adds material to the upper and lower cartridge shells at their end regions; the new fit has CAD checks but still needs a physical print check. Dry-fit both printed halves, then check the side-wall openings, magnetic docking, USB-C seating, switch access, and cradle storage.
+- `ChargePad`: the angled upper and magnetic lower. The rear acrylic and feet are removed; retain the PCB stack/posts and original lower screws. Battery stays exposed. RC2 adds material at the ends of the upper and lower cartridge shells. Dry-fit both printed halves, then check the side-wall openings, magnetic docking, USB-C seating, switch access, and cradle storage.
 - `Magnetic_USB_C_Cover`: the approved sculpted cover with tapered ends, flared USB-C opening and grip grooves, using the same magnetic attachment.
 - `Desk_Cradle_Contoured_12deg`: the contoured drop-in cradle with a larger storage bay and optional ChargePad tray. See [contoured cradle printing and assembly](CONTOURED-CRADLE.md).
 - `Desk_Cradle_12deg` (flush deck option): print left and right for the X1 Carbon. The doorless storage pocket fits a removable ChargePad insert. The perimeter is smooth. Four recessed foot wells, two optional inboard locators and flush plugs are included. See [cradle printing and assembly](FLUSH-CRADLE.md).
@@ -76,7 +76,7 @@ The CODE connector opening is aligned with J3 (X = −59.5 mm). Check the actual
 
 Magnet pockets are Ø6.30 × 3.05 mm for the supplied nominal Ø6 mm discs just under 3 mm thick. Two magnets in the main case, two in the ChargePad and two in the optional cover. Check polarity against the actual host before fixing them, and keep faces flush.
 
-`Assembly` STEP files are for inspection, not plate-sized print jobs. Fusion imports preserve the earlier project history; this is not yet a fully constrained native parametric rebuild. Manufacturing clearances still require a physical print check with the chosen filament.
+`Assembly` STEP files show how the parts fit together. The Fusion archive preserves earlier project history and includes imported solids. Check the fit of your own prints with your chosen filament before bonding.
 
 The December SD relief passed CAD and mesh checks. Base-shell card access and any optional locator still need physical validation. Historical baseline checks, where included, are labeled separately.
 

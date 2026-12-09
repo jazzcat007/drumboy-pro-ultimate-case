@@ -2,4 +2,4 @@ af8c9a7deb0a85e0ea4df4da21d6bcdc4763ec48789f86c8c9b771baf5c01b97  DrumBoy-Pro-Di
 cf368a1eace13a85f7e41a783635b401ceaccef0715d3016dd85810ca4d862a6  DrumBoy-Pro-SD-Clamshell-Prototype.zip
 f59a70139e40971aadda215f30600db68c0a542419b5fe95a45b188f1b71f572  DrumBoy-Pro-SD-L-Bezel.zip
 4039df3f370bfbb550c9cf7bbafefbac564ec474e9ab1cb318044dacbcd9f53e  DrumBoy-Pro-Ultimate-Contoured-Cradle.f3d
-caff381b31dd8d798e3c0a7b9af6644b7fb0892e929a5c7c974de87af17e9f85  DrumBoy-Pro-Ultimate-Print-and-STEP.zip
+8de8ca62320c51bb0a2c946304f5c17947bad258e1f013a620ba8197ab51c486  DrumBoy-Pro-Ultimate-Print-and-STEP.zip

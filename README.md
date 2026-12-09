@@ -3,8 +3,9 @@
 A printable enclosure for the Randomwaves DrumBoy Pro with an optional magnetic
 ChargePad cartridge, USB-C cover, and 12° drop-in cradle with storage.
 
-**v1 release candidate.** Physical microSD access on the current lower shell
-still needs a fit test. That result will determine when this becomes v1.0.0.
+**v1 release candidate.** The project maintainer confirmed the physical fit of
+the RC2 build. The microSD slot on the current lower shell is the remaining fit
+check before v1.0.0.
 
 ## Download the printable files
 
